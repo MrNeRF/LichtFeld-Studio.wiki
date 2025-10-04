@@ -1,4 +1,5 @@
-# Tools
+# Components
+## Tools
 
 1. **Create tool files**: `src/visualizer/tools/your_tool.hpp` and `.cpp`
    - Inherit from `ToolBase`, implement: `getName()`, `getDescription()`, `renderUI()`
