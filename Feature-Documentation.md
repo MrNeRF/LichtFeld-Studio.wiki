@@ -17,10 +17,6 @@ LFS provides two modes of pose optimization:
 ## When to Use
 Use 3DGUT when your COLMAP camera model is not PINHOLE or SIMPLE_PINHOLE.
 
-:::warning
-RealityScan (formerly RealityCapture) may export datasets with a camera model that has distortion with images that are undistorted. If you attempt to use 3DGUT with a dataset like this, the results will be incorrect. The `--rc` flag can be used to ignore the distortion parameters in this case.
-:::
-
 ## How to Use
 To enable 3DGUT, use the `--gut` flag.
 
