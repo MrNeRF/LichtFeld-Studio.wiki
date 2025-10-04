@@ -1,5 +1,3 @@
-# Windows
-
 # TLDR
 
 - Install Visual Studio 2022
