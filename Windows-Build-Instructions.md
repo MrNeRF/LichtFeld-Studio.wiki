@@ -6,9 +6,9 @@
 - Install GIT
 - Follow the [instructions for "Windows"](https://github.com/MrNeRF/gaussian-splatting-cuda/?tab=readme-ov-file#build-instructions) 
 
-## Step 1: Installation Dependencies
+# Step 1: Installation Dependencies
 
-### Visual Studio 2022
+## Visual Studio 2022
 - Download installer from https://visualstudio.microsoft.com/vs/community/
 	- **NOT** Visual Studio Code
 		- this does not contain the required files for building LichtFeld Studio
@@ -22,7 +22,7 @@
   
 - After installation is complete, exit Visual Studio if it was started automatically
 
-### CUDA Toolkit 12.8
+## CUDA Toolkit 12.8
 - <u>Important</u>:
 	- Dont start installation until Visual Studio has completed installation
 	- if you have another version of CUDA Toolkit, uninstall it and re-install CUDA Toolkit 12.
@@ -43,7 +43,7 @@
 
 - Press "next" and close the installation
 
-### Python 3
+## Python 3
 - Download the Windows installer for the latest stable release from https://www.python.org/downloads/windows/
 - Run the installer
 - Choose "Customize the installation"
@@ -60,12 +60,12 @@
 - Press "install" to start the installation
 - Close the installer when completed
 
-### Git
+## Git
 - Download Windows installer from https://git-scm.com/downloads
 - Follow instructions, use default settings for all options (there are many)
 - Close installation after completion
 
-## Step 2: Verifying your prerequisites
+# Step 2: Verifying your prerequisites
 
 - Press start and find "developer command prompt for VS 2022"
 - Type the following commands to verify your installation:
@@ -86,7 +86,7 @@
 <img width="1108" height="622" alt="image" src="https://github.com/user-attachments/assets/9cdee296-47f4-4cde-8072-03829ecc6342" />
 
 
-## Step 3: Downloading and building LichtFeld Studio
+# Step 3: Downloading and building LichtFeld Studio
 
 - Press start and find "x64 native tools command prompt for VS 2022"
 - Create a directory "repos".
@@ -142,7 +142,7 @@ After the last step is complete, you should have a new directory "\build" where 
 <img width="1276" height="744" alt="image" src="https://github.com/user-attachments/assets/0daee03d-8aa5-4168-a5d0-c317491e21ff" />
 
 
-## Troubleshooting
+# Troubleshooting
 
 **Before anything else:**
 - Make sure you run all commands from the "developer command prompt for VS 2022" (not standard command or cmd or powershell)
@@ -150,19 +150,19 @@ After the last step is complete, you should have a new directory "\build" where 
 - Uninstall all CUDA Toolkit versions and re-install 12.
 - Delete the gaussian splatting directory, and restart the instructions from Step 3
 
-### Common issues
-#### Release build works, but debug build fails with error "cannot open file 'python313_d.lib'"
+## Common issues
+### Release build works, but debug build fails with error "cannot open file 'python313_d.lib'"
 - This could be missing python debug libraries
 - Run the python setup again, choose "modify" and select "download debug binaries"
 - Copy the files python313_d.lib from your python installation directory to the build\debug directory
   	  
-#### Cannot open include file
+### Cannot open include file
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/60eaae64-3b85-42af-9276-31550b5d3d33" />
 
 - Run the visual studio installation and modify the installation. Verify you have the C++ package installed (see step 1)
 
-#### Building does not generate the .exe, but only the lib file
+### Building does not generate the .exe, but only the lib file
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/28b2ed73-d0b1-492a-aa1d-7762391e94d1" />
 
@@ -172,7 +172,7 @@ After the last step is complete, you should have a new directory "\build" where 
 	cmake -B build -DCMAKE_BUILD_TYPE=Release -G Ninja -DCMAKE_TOOLCHAIN_FILE="../vcpkg/scripts/buildsystems/vcpkg.cmake"
 	cmake --build build -j
 	```
-#### Unable to find Ninja ###
+### Unable to find Ninja ###
 ```
 CMake Error: CMake was unable to find a build program corresponding to "Ninja".  CMAKE_MAKE_PROGRAM is not set.  You probably need to select a different build tool.
 CMake Error: CMAKE_CUDA_COMPILER not set, after EnableLanguage
@@ -189,14 +189,14 @@ CMake Error: CMAKE_C_COMPILER not set, after EnableLanguage
 ```
 Solution: move your directory structure (`LichtFeld-Studio` and `vcpkg`) to a directory without a space.
 
-#### Other things to check
+### Other things to check
 - Type "set" in the console
 - Verify the following environment variables
 	- CUDA_ROOT -> must point to your cuda toolkit installation
    	- INCLUDE -> must point to your Visual Studio installation
    	- PATH -> must contain path to all binaries of the installed tools (Python, Visual Studio, CUDA Toolkit, Git)
 
-#### Manual installation of CUDA in Visual Studio
+### Manual installation of CUDA in Visual Studio
 - set CUDA_ROOT environment variable manually
 - copy the files from
 	`C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\extras\visual_studio_integration\MSBuildExtensions`
