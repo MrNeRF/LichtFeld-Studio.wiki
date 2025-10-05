@@ -4,7 +4,7 @@
 - Install CUDA Toolkit 12.8 after installing Visual Studio
 - Install Python 3.13.X
 - Install GIT
-- Follow the [instructions for "Windows"](https://github.com/MrNeRF/gaussian-splatting-cuda/?tab=readme-ov-file#build-instructions) 
+- Follow the [instructions for "Windows"](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-Instructions-%E2%80%90-Windows#step-3-downloading-and-building-lichtfeld-studio) 
 
 # Step 1: Installation Dependencies
 
