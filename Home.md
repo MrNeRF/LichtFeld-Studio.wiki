@@ -1,5 +1,5 @@
 ## Installation
-Binaries are not provided yet. Please follow the instructions to build LichtFeld Studio from source.
+Binaries are not provided yet. Please follow the [instructions to build LichtFeld Studio from source](https://github.com/MrNeRF/LichtFeld-Studio/wiki#build-instructions).
 
 ### Requirements
 
