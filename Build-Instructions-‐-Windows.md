@@ -67,7 +67,7 @@
 
 # Step 2: Verifying your prerequisites
 
-- Press start and find "developer command prompt for VS 2022"
+- Press start and find "x64 native tools command prompt for VS 2022"
 - Type the following commands to verify your installation:
 	```powershell
 	cmake --version
@@ -89,6 +89,13 @@
 # Step 3: Downloading and building LichtFeld Studio
 
 - Press start and find "x64 native tools command prompt for VS 2022"
+Execute the commands below:
+
+- go to your user directory
+	```powershell
+	cd %userprofile%
+	```
+
 - Create a directory "repos".
 
 	note: create this folder in a directory that does not contain spaces or the build process will fail later
