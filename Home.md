@@ -29,9 +29,35 @@ Have a look at these 2 introduction videos on how to get your images ready for u
 [![LichtFeld Studio Beginner Tutorial - Using Reality Scan to create a  dataset for LichtFeld Studio](http://img.youtube.com/vi/JWmkhTlbDvg/0.jpg)](http://www.youtube.com/watch?v=JWmkhTlbDvg "Watch on youtube")
 [![LichtFeld Studio Beginner Tutorial - Using Colmap to create a  dataset for LichtFeld Studio](http://img.youtube.com/vi/-3TBbukYN00/0.jpg)](https://www.youtube.com/watch?v=-3TBbukYN00 "Watch on youtube")
 
-Example datasets can be found here
+Example datasets can be found [here](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Example-Dataset)
 
 Once your dataset is ready, you can use LFS to train your images to create a Gaussian Splat, either using the GUI or the command line.
 
-* GUI
-* [command line options](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Command-Line-Options)
+* GUI: start LightFeld Studio and use "Import dataset" to load your dataset
+* Command line:
+Basic training:
+```bash
+./build/LichtFeld-Studio -d data/garden -o output/garden
+```
+
+Training with evaluation and visualization:
+```bash
+./build/LichtFeld-Studio \
+    -d data/garden \
+    -o output/garden \
+    --eval \
+    --save-eval-images \
+    --render-mode RGB_D \
+    -i 30000
+```
+
+MCMC strategy with limited Gaussians:
+```bash
+./build/LichtFeld-Studio \
+    -d data/garden \
+    -o output/garden \
+    --strategy mcmc \
+    --max-cap 500000
+```
+
+More command line options: [command line options](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Command-Line-Options)
