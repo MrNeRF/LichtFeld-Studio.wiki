@@ -1,4 +1,20 @@
 # Components
+## Project Architecture
+
+```
+LichtFeld-Studio/
+├── src/
+│   ├── core/          # Foundation (data structures, utilities)
+│   ├── geometry/      # Geometric operations
+│   ├── loader/        # Dataset loading (COLMAP, PLY, Blender)
+│   ├── training/      # Training pipeline and strategies
+│   ├── rendering/     # CUDA/OpenGL rendering
+│   └── visualizer/    # Interactive GUI
+├── gsplat/            # Optimized rasterization backend
+├── fastgs/            # Fast Gaussian splatting kernels
+└── parameter/         # JSON configuration files
+```
+
 ## Tools
 
 1. **Create tool files**: `src/visualizer/tools/your_tool.hpp` and `.cpp`
