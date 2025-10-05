@@ -152,7 +152,7 @@ After the last step is complete, you should have a new directory "\build" where 
 # Troubleshooting
 
 **Before anything else:**
-- Make sure you run all commands from the "developer command prompt for VS 2022" (not standard command or cmd or powershell)
+- Make sure you run all commands from the "x64 native tools command prompt for VS 2022" (not standard command or cmd or powershell or "developer command prompt for VS 2022")
 - Verify if you have the proper requirements installed -see Step 2
 - Uninstall all CUDA Toolkit versions and re-install 12.
 - Delete the gaussian splatting directory, and restart the instructions from Step 3
