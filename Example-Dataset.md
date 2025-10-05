@@ -1,5 +1,4 @@
-
-### Dataset Preparation
+## Dataset Preparation
 
 Download and extract the Tanks & Trains dataset:
 
@@ -8,7 +7,7 @@ wget https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/datasets/input/tan
 unzip tandt_db.zip -d data/
 ```
 
-### Training
+## Training
 
 Basic training:
 ```bash
