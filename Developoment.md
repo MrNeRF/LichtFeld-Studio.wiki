@@ -1,5 +1,4 @@
-# Components
-## Project Architecture
+# Project Architecture
 
 ```
 LichtFeld-Studio/
@@ -15,6 +14,7 @@ LichtFeld-Studio/
 └── parameter/         # JSON configuration files
 ```
 
+# Components
 ## Tools
 
 1. **Create tool files**: `src/visualizer/tools/your_tool.hpp` and `.cpp`
