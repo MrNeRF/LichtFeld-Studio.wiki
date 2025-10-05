@@ -27,4 +27,4 @@ Binaries are not provided yet. Please follow the instructions to build LichtFeld
 # Usage
 
 * GUI
-* command line options
+* [command line options](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Command-Line-Options)
