@@ -1,3 +1,8 @@
+# Development Requirements
+- C++23 compatible compiler (GCC 14+ or Clang 17+)
+- CUDA 12.8+ for GPU development
+- Apply `clang-format` for code style
+
 # Project Architecture
 
 ```
