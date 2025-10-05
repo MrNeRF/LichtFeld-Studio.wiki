@@ -67,3 +67,10 @@ This will save out renders from the camera poses corresponding to `IMG_6672.JPG`
         ├── 000200.png
         └── ...
 ```
+
+# LPIPS Model Details
+
+The implementation uses `weights/lpips_vgg.pt`, exported from `torchmetrics` with:
+- **Network**: VGG with ImageNet pretrained weights
+- **Input range**: [-1, 1] (conversion handled internally)
+- **Normalization**: Included in model
