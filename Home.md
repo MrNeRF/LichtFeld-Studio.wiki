@@ -1,6 +1,4 @@
-Welcome to the LichtFeld-Studio wiki!
-
-# Installation
+## Installation
 Binaries are not provided yet. Please follow the instructions to build LichtFeld Studio from source.
 
 ### Requirements
@@ -18,13 +16,13 @@ Binaries are not provided yet. Please follow the instructions to build LichtFeld
 - **VRAM**: Minimum 8GB recommended
 - **Tested GPUs**: RTX 4090, RTX A5000, RTX 3090Ti, A100, RTX 2060 SUPER
 
-# Build instructions
+## Build instructions
 
 * [Linux](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-Instructions-%E2%80%90-Linux)
 * [Windows](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-Instructions-%E2%80%90-Windows)
 * [Docker](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-instructions-%E2%80%90-Docker)
 
-# Usage
+## Usage
 
 * GUI
 * [command line options](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Command-Line-Options)
