@@ -20,9 +20,9 @@ Binaries are not provided yet. Please follow the instructions to build LichtFeld
 
 # Build instructions
 
-Linux
-Windows
-Docker
+* [Linux](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-Instructions-%E2%80%90-Linux)
+* [Windows](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-Instructions-%E2%80%90-Windows)
+* [Docker](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-instructions-%E2%80%90-Docker)
 
 # Usage
 
