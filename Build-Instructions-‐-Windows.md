@@ -2,7 +2,6 @@
 
 - Install Visual Studio 2022
 - Install CUDA Toolkit 12.8 after installing Visual Studio
-- Install Python 3.13.X
 - Install GIT
 - Follow the [instructions for Windows](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-Instructions-%E2%80%90-Windows#step-3-downloading-and-building-lichtfeld-studio) 
 
@@ -43,22 +42,6 @@
 
 - Press "next" and close the installation
 
-## Python 3
-- Download the Windows installer for the latest stable release from https://www.python.org/downloads/windows/
-- Run the installer
-- Choose "Customize the installation"
-- In the first options screen, select all options
-
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/f6350398-43dc-485a-b0ae-e4ac81580eed" />
-
-- In "Advanced options", make sure the following are selected:
-	- Add Python to environment variables
- 	- Download debug binaries
-
- <img width="400" alt="image" src="https://github.com/user-attachments/assets/7cb1a205-85cd-4a9e-b504-b630dcada95a" />
-
-- Press "install" to start the installation
-- Close the installer when completed
 
 ## Git
 - Download Windows installer from https://git-scm.com/downloads
@@ -75,13 +58,10 @@
 	nvcc --version
 	
 	git --version
-	
-	Python --version
 	```
 - Cmake: Must be 3.30 or higher
 - nvcc: Verify that 12.8 is being used
 - git: Verify that git shows version information
-- python: Verify that 3.10 or above is used
 
 <img width="1108" height="622" alt="image" src="https://github.com/user-attachments/assets/9cdee296-47f4-4cde-8072-03829ecc6342" />
 
@@ -154,7 +134,7 @@ After the last step is complete, you should have a new directory "\build" where 
 **Before anything else:**
 - Make sure you run all commands from the "x64 native tools command prompt for VS 2022" (not standard command or cmd or powershell or "developer command prompt for VS 2022")
 - Verify if you have the proper requirements installed -see Step 2
-- Uninstall all CUDA Toolkit versions and re-install 12.
+- Uninstall all CUDA Toolkit versions and re-install 12.8
 - Delete the gaussian splatting directory, and restart the instructions from Step 3
 
 ## Common issues
