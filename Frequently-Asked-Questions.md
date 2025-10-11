@@ -37,9 +37,13 @@ LFS is not yet meant for a wide public release. There is no installer yet, becau
 ## How do I export the created splat
 The gaussian splat is automatically created in the directory where you have saved your LFS project.  In case you did not save your project, you can do so after training.  If you did not save your project, the .ply is in a temporary directory
 	
-## What is the maximum number of images that LFS can train
+## What is the maximum number of images that LFS can train?
 LFS does not impose a maximum number of images. But more images require more training steps. You can play with the `steps-scaler` setting to change this ratio automatically if needed.  
 Image count should not directly affect resource/VRAM usage, but image resolution will.
-	
+
+## What is the maximum resolution of the images that LFS can train?
+The maximum resolution for images is 16777216 pixels, which is 4096x4096 pixels.
+If your images are above 4096 pixels in width, by default, LFS will rescale them to a maximum width of 4096.  To improve speed, we recommend to rescale the images when exporting to colmap format.
+
 ## Does LFS support multiple GPUs?
 Not currently. PRs welcome.
