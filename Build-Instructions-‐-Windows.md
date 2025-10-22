@@ -97,11 +97,11 @@ Execute the commands below:
 	```
 - Checkout stable version
 	```powershell
+	cd LichtFeld-Studio
 	git checkout v0.2.0
 	```
 - Create directories
 	```powershell
-	cd LichtFeld-Studio
 	if not exist external mkdir external
 	if not exist external\debug mkdir external\debug
 	if not exist external\release mkdir external\release
