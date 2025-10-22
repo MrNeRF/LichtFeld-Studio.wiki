@@ -95,6 +95,10 @@ Execute the commands below:
 	```powershell
 	git clone https://github.com/MrNeRF/LichtFeld-Studio
 	```
+- Checkout stable version
+	```powershell
+	git checkout v0.2.0
+	```
 - Create directories
 	```powershell
 	cd LichtFeld-Studio
