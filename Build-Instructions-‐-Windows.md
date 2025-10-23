@@ -180,6 +180,16 @@ CMake Error: CMAKE_C_COMPILER not set, after EnableLanguage
 ```
 Solution: move your directory structure (`LichtFeld-Studio` and `vcpkg`) to a directory without a space.
 
+### Out of memory
+- If you find this in your build output
+```
+catastrophic error: out of memory
+```
+- Reduce used threads:
+```
+cmake --build build -j4 # 4 threads
+```
+
 ### Other things to check
 - Type "set" in the console
 - Verify the following environment variables
