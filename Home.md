@@ -22,7 +22,7 @@ Binaries are not provided yet. Please follow the [instructions to build LichtFel
 * [Windows](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-Instructions-%E2%80%90-Windows)
 * [Docker](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-instructions-%E2%80%90-Docker)
 
-[![LichtFeld Studio Windows Installation Tutorial](http://img.youtube.com/vi/aX8MTlr9Ypc/0.jpg)](http://www.youtube.com/watch?v=JWmkhTlbDvg "Watch on youtube")
+[![LichtFeld Studio Windows Installation Tutorial](http://img.youtube.com/vi/aX8MTlr9Ypc/0.jpg)](http://www.youtube.com/watch?v=aX8MTlr9Ypc "Watch on youtube")
 
 ## Usage
 The preferred way to use LichtFeld Studio is to import your data (undistorted images + pointcloud + camera locations) in COLMAP format.  
