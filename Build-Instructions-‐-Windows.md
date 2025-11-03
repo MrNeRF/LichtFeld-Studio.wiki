@@ -98,7 +98,7 @@ Execute the commands below:
 - Checkout stable version
 	```powershell
 	cd LichtFeld-Studio
-	git checkout v0.2.0
+	git checkout v0.2.1
 	```
 - Create directories
 	```powershell
