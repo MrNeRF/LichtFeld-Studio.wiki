@@ -146,7 +146,29 @@ After the last step is complete, you should have a new directory "\build" where 
 - This could be missing python debug libraries
 - Run the python setup again, choose "modify" and select "download debug binaries"
 - Copy the files python313_d.lib from your python installation directory to the build\debug directory
-  	  
+
+### vcpkg fails to install depenencies due to permission errors
+
+An example may look like this:
+```
+error: rename_or_delete("###/vcpkg/buildtrees/versioning_/versions/args/eca261df4af60a96e04f46c28f27e5aeee0290a1_46724.tmp", "###\vcpkg\buildtrees\versioning_\versions\args\eca261df4af60a96e04f46c28f27e5aeee0290a1"): unknown errornote: while checking out port args with git tree eca261df4af60a96e04f46c28f27e5aeee0290a1
+
+note: See https://learn.microsoft.com/vcpkg/users/versioning-troubleshooting?WT.mc_id=vcpkg_inproduct_cli for more information.
+
+note: while loading args@6.4.7
+```
+Deleting buildtrees and regenerating won't fix the issue.
+
+The solution is to find the source of the problem: what blocks delete/rename.
+Try these first:
+1. Temporarily add the `repos` folder containing LichtFeld-Studio and vcpkg to the antivirus exclude list (e.g. Windows Security > Virus & threat protection > Exclusions for Windows defender or the equivalent of the AV software you use)
+2. Temporarily pause any file search/indexing services (e.g. run `services.msc` and stop Windows Search (or similar custom search services))
+3. Temporarily pause file sync services (e.g. DropBox, OneDrive, GoogleDrive, etc.), especially if they access parent folders.
+
+This should resolve the issue and dependencies should intall via vcpkg.
+
+If the problem persists, you may need to investigate deeper and [procmon](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon) can help filter changes to the `repos` subfolders and find access denied / shared violation type of events and their sources.
+
 ### Cannot open include file
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/60eaae64-3b85-42af-9276-31550b5d3d33" />
