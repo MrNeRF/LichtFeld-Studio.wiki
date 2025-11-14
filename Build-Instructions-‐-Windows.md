@@ -21,6 +21,21 @@
   
 - After installation is complete, exit Visual Studio if it was started automatically
 
+### Important for non English Windows installations
+
+If your Windows installation is not using English as the default language, Visual Studio may install a non English language pack.  
+This can cause vcpkg to fail when building certain dependencies, such as `expat`, due to localization related issues in the Visual Studio toolchain.
+
+To avoid this, or to fix build failures already encountered:
+
+1. Open the Visual Studio Installer  
+2. Select "Modify"  
+3. Remove all non English language packs  
+4. Install the "English" language pack  
+5. Apply changes and restart the x64 Native Tools Command Prompt
+
+After applying these changes, retry the build process.
+
 ## CUDA Toolkit 12.8
 - <u>Important</u>:
 	- Dont start installation until Visual Studio has completed installation
