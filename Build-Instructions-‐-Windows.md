@@ -7,12 +7,16 @@
 
 # Step 1: Installation Dependencies
 
-## Visual Studio 2022
-- Download installer from https://visualstudio.microsoft.com/vs/community/
+## Visual Studio 2022 Community Edition
+- Download the community edition installer from https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history#release-dates-and-build-numbers
+<img width="789" height="168" alt="image" src="https://github.com/user-attachments/assets/96b02a37-5258-4bf1-aeb1-23a7a64c0e64" />
+
 	- **NOT** Visual Studio Code
 		- this does not contain the required files for building LichtFeld Studio
 	- **NOT** Visual Studio 2019
 		- This contains old cmake version
+	- **NOT** Visual Studio 2026
+		- This version is not yet detected by CUDA installations
 - Run setup.exe
 - Install the following packages:
 	- Desktop Development with C++
