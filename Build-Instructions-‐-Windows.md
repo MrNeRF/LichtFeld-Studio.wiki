@@ -198,7 +198,7 @@ CMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage
 CMake Error: CMAKE_C_COMPILER not set, after EnableLanguage
 -- Configuring incomplete, errors occurred!
 ```
-- Possible cause: your build directory is containing a SPACE in the path.  The log file will show something like:
+- Possible cause 1: your build directory is containing a SPACE in the path.  The log file will show something like:
 ```
 -- Warning: Paths with embedded space may be handled incorrectly by configure:
    D:/repo space/repos/vcpkg/packages/hwloc_x64-windows
@@ -206,6 +206,12 @@ CMake Error: CMAKE_C_COMPILER not set, after EnableLanguage
    Please move the path to one without whitespaces!
 ```
 Solution: move your directory structure (`LichtFeld-Studio` and `vcpkg`) to a directory without a space.
+
+
+
+- Possible cause 2: There is a problem with your current vcpkg installation
+
+Solution: Delete repos/vcpkg and redo the vcpkg setup step
 
 ### Out of memory
 - If you find this in your build output
