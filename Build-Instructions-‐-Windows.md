@@ -103,25 +103,7 @@ Execute the commands below:
 - Checkout stable version
 	```powershell
 	cd LichtFeld-Studio
-	git checkout v0.2.1
-	```
-- Create directories
-	```powershell
-	if not exist external mkdir external
-	if not exist external\debug mkdir external\debug
-	if not exist external\release mkdir external\release
-	```
-- Download LibTorch (Debug)
-	```powershell
-	curl -L -o libtorch-debug.zip https://download.pytorch.org/libtorch/cu128/libtorch-win-shared-with-deps-debug-2.7.0%2Bcu128.zip
-	tar -xf libtorch-debug.zip -C external\debug
-	del libtorch-debug.zip
-	```
-- Download LibTorch (Release)
-	```powershell
-	curl -L -o libtorch-release.zip https://download.pytorch.org/libtorch/cu128/libtorch-win-shared-with-deps-2.7.0%2Bcu128.zip
-	tar -xf libtorch-release.zip -C external\release
-	del libtorch-release.zip
+	git checkout v0.3.0
 	```
 - Build configuration files and download dependencies
 	```powershell
@@ -135,8 +117,21 @@ After the last step is complete, you should have a new directory "\build" where 
 
 <img width="1110" height="683" alt="image" src="https://github.com/user-attachments/assets/605c5b3a-53b3-4f16-85e2-05e9af2327cd" />
 
-<img width="1276" height="744" alt="image" src="https://github.com/user-attachments/assets/0daee03d-8aa5-4168-a5d0-c317491e21ff" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/b3526d79-b30a-492c-8589-42be60d29d11" />
 
+
+# Updating
+The above instructions will create a version of LichtFeld Studio that is found to be stable for general usage. If you want to update to a later version, you can use these instructions:
+
+- Press start and find "x64 native tools command prompt for VS 2022"
+- go to the directory where you installed LichtFeld Studio and execute the commands:
+
+	```powershell
+	cd LichtFeld-Studio
+	git checkout master
+	git pull
+	cmake --build build -j
+	```
 
 # Troubleshooting
 
