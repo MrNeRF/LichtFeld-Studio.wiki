@@ -121,11 +121,24 @@ After the last step is complete, you should have a new directory "\build" where 
 
 
 # Updating
-The above instructions will create a version of LichtFeld Studio that is found to be stable for general usage. If you want to update to a later version, you can use these instructions:
+If you have an earlier version of LichtFeld Studio and want to upgrade to the latest release, you can use these instructions:
 
 - Press start and find "x64 native tools command prompt for VS 2022"
 - go to the directory where you installed LichtFeld Studio and execute the commands:
 
+	```powershell
+	cd vcpkg
+        git pull
+        cd ..
+	cd LichtFeld-Studio
+	git checkout v0.3.0
+	git pull
+	cmake --build build -j
+	```
+
+This will update vcpkg if required, and after that, we grab the latest version of LichtFeld-Studio and build it from source again.
+
+If you would like to test and build the latest source release:
 	```powershell
 	cd vcpkg
         git pull
@@ -136,7 +149,6 @@ The above instructions will create a version of LichtFeld Studio that is found t
 	cmake --build build -j
 	```
 
-This will update vcpkg if required, and after that, we grab the latest version of LichtFeld-Studio and build it from source again.
 
 # Troubleshooting
 
