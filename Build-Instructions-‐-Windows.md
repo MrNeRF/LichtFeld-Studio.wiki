@@ -127,11 +127,16 @@ The above instructions will create a version of LichtFeld Studio that is found t
 - go to the directory where you installed LichtFeld Studio and execute the commands:
 
 	```powershell
+	cd vcpkg
+        git pull
+        cd ..
 	cd LichtFeld-Studio
 	git checkout master
 	git pull
 	cmake --build build -j
 	```
+
+This will update vcpkg if required, and after that, we grab the latest version of LichtFeld-Studio and build it from source again.
 
 # Troubleshooting
 
