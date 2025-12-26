@@ -1,5 +1,8 @@
 ## Installation
-Binaries are not provided yet. Please follow the [instructions to build LichtFeld Studio from source](https://github.com/MrNeRF/LichtFeld-Studio/wiki#build-instructions).
+
+Binaries for windows are available as [nightly bulds](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/nightly) and are for users who would like to try out the software.
+
+If you want to build from source, please follow the [instructions to build LichtFeld Studio from source](https://github.com/MrNeRF/LichtFeld-Studio/wiki#build-instructions).
 
 ### Requirements
 
