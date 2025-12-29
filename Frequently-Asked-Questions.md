@@ -10,9 +10,6 @@ LFS is not yet meant for a wide public release. There is no installer yet, becau
 	- Use undistorted images for training
 	- Do not rescale/resample/sharpen/noise reduction/… your images
 	- Check alignments of the cameras for errors
-	- Adjust the parameter "position" from the default 0.00016 to 0.000016
-	- try enabling pose optimisation from the command line: `--pose-opt`
-
 		
 ## My system / training is slow, even less than 1 iteration / second.   What could be the cause?
 - Possible Causes:
