@@ -55,11 +55,6 @@ export VCPKG_ROOT=/path/to/vcpkg  # Add to ~/.bashrc
 git clone https://github.com/MrNeRF/LichtFeld-Studio
 cd LichtFeld-Studio
 
-# Download LibTorch 2.7.0 with CUDA 12.8
-wget https://download.pytorch.org/libtorch/cu128/libtorch-cxx11-abi-shared-with-deps-2.7.0%2Bcu128.zip  
-unzip libtorch-cxx11-abi-shared-with-deps-2.7.0+cu128.zip -d external/
-rm libtorch-cxx11-abi-shared-with-deps-2.7.0+cu128.zip
-
 # Build
 cmake -B build -DCMAKE_BUILD_TYPE=Release -G Ninja
 
