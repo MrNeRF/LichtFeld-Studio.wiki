@@ -1,3 +1,5 @@
+#### Note: If you only want to run Lichtfeld Studio, you don't need to do any of this. Grab a pre-built zip from [here](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/nightly) instead, extract it, and just run the .exe in the bin folder.
+
 # TLDR
 
 - Install Visual Studio 2022
