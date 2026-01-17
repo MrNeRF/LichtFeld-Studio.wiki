@@ -1,4 +1,4 @@
-#### Note: If you only want to run Lichtfeld Studio, you don't need to do any of this. Grab a pre-built zip from [here](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/nightly) instead, extract it, and just run the .exe in the bin folder.
+#### Note: If you only want to run Lichtfeld Studio, you don't need to do any of this. Grab a pre-built zip from [here](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.4.0) instead, extract it, and just run the .exe in the bin folder.
 
 # TLDR
 
@@ -105,7 +105,7 @@ Execute the commands below:
 - Checkout stable version
 	```powershell
 	cd LichtFeld-Studio
-	git checkout v0.3.0
+	git checkout v0.4.0
 	```
 - Build configuration files and download dependencies
 	```powershell
@@ -133,7 +133,7 @@ If you have an earlier version of LichtFeld Studio and want to upgrade to the la
         git pull
         cd ..
 	cd LichtFeld-Studio
-	git checkout v0.3.0
+	git checkout v0.4.0
 	git pull
 	cmake --build build -j
 	```
