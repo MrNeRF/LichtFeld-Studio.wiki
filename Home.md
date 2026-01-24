@@ -11,7 +11,7 @@ If you want to build from source, please follow the [instructions to build Licht
 - **CMake**: 3.30 or higher
 - **Compiler**: C++23 compatible (GCC 14+ or Clang 17+)
 - **Driver**: Nvidia driver version 570 or higher (required)
-- **CUDA**: 12.8 or higher (required)
+- **CUDA** (toolkit): 12.8 or higher (required)
 - **vcpkg**: For dependency management
 
 \* While technically supported, Ubuntu(-based) distros versions 24.04 and older do not natively offer a new enough CMake version or cuda-toolkit. You will have to manually set these up, which is not trivial and out of scope for LFS documentation. It's recommended you use a Linux distribution with more recent package versions if you aren't comfortable with working outside of your system's package manager.
