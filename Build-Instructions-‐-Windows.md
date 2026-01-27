@@ -133,6 +133,7 @@ If you have an earlier version of LichtFeld Studio and want to upgrade to the la
         git pull
         cd ..
 	cd LichtFeld-Studio
+	git pull
 	git checkout v0.4.0
 	git pull
 	cmake --build build -j
@@ -146,6 +147,7 @@ If you would like to test and build the latest source release:
         git pull
         cd ..
 	cd LichtFeld-Studio
+	git pull
 	git checkout master
 	git pull
 	cmake --build build -j
