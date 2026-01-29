@@ -1,6 +1,7 @@
 ## Installation
 
-Binaries for windows are available as [nightly bulds](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/nightly) and are for users who would like to try out the software.
+Pre-built binaries for Windows are available as [releases](https://github.com/MrNeRF/LichtFeld-Studio/releases) and [nightly bulds](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/nightly) and are for users who would like to try out the software.  
+Simply download, unzip and run the .exe in the bin folder, no compilation necessary.
 
 If you want to build from source, please follow the [instructions to build LichtFeld Studio from source](https://github.com/MrNeRF/LichtFeld-Studio/wiki#build-instructions).
 
