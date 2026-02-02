@@ -6,6 +6,7 @@ LFS is not yet meant for a wide public release. There is no installer yet, becau
 	- You are using distorted images, where LFS expects undistorted images
 	- You have done post processing on your images AFTER undistortion
 	- Your alignment is having a too big of an error margin
+	- Adjust the parameter "position" from the default 0.00016 to 0.000016
 -  Resolutions
 	- Use undistorted images for training
 	- Do not rescale/resample/sharpen/noise reduction/… your images
