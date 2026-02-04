@@ -51,8 +51,8 @@ cd vcpkg && ./bootstrap-vcpkg.sh -disableMetrics && cd ..
 ## If you want you can specify vcpkg locally without globally setting env variable (see -DCMAKE_TOOLCHAIN_FILE version)
 export VCPKG_ROOT=/path/to/vcpkg  # Add to ~/.bashrc
 
-# Clone repository
-git clone https://github.com/MrNeRF/LichtFeld-Studio
+# Clone repository and submodules
+git clone --recursive https://github.com/MrNeRF/LichtFeld-Studio
 cd LichtFeld-Studio
 
 # Build
