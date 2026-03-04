@@ -1,5 +1,7 @@
 ## Compiler Setup
 
+If you are on Ubuntu 25.04 please note: https://github.com/MrNeRF/LichtFeld-Studio/issues/906
+
 <details>
 <summary><b>Ubuntu 24.04+ (GCC 14)</b></summary>
 
