@@ -134,7 +134,7 @@ If you have an earlier version of LichtFeld Studio and want to upgrade to the la
         cd ..
 	cd LichtFeld-Studio
 	git pull
-	git checkout v0.4.0
+	git checkout v0.5.1
 	git pull
 	cmake --build build -j
 	```
