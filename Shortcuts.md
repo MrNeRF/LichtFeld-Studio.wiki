@@ -1,4 +1,4 @@
-# LichtFeld Studio Keyboard Shortcuts (0.5.2)
+LichtFeld Studio Keyboard Shortcuts (0.5.2)
 
 | Category| Shortcut | Decription |
 | :---| :--- | :--- |
