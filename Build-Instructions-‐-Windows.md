@@ -5,6 +5,7 @@
 - Install Visual Studio 2022
 - Install CUDA Toolkit 12.8 after installing Visual Studio
 - Install GIT
+- Install PERL
 - Follow the [instructions for Windows](https://github.com/MrNeRF/LichtFeld-Studio/wiki/Build-Instructions-%E2%80%90-Windows#step-3-downloading-and-building-lichtfeld-studio) 
 
 # Step 1: Installation Dependencies
@@ -55,6 +56,9 @@
 - Follow instructions, use default settings for all options (there are many)
 - Close installation after completion
 
+## Perl
+- Install Strawberry Perl from https://strawberryperl.com/, or via your favorite package manager (e.g. scoop, chocolatey, ...)
+
 # Step 2: Verifying your prerequisites
 
 - Press start and find "x64 native tools command prompt for VS 2022"
@@ -65,10 +69,13 @@
 	nvcc --version
 	
 	git --version
+
+        perl --version
 	```
 - Cmake: Must be 3.30 or higher
 - nvcc: Verify that 12.8 is being used
 - git: Verify that git shows version information
+- perl: Must be 5.42 or higher
 
 <img width="1108" height="622" alt="image" src="https://github.com/user-attachments/assets/9cdee296-47f4-4cde-8072-03829ecc6342" />
 
@@ -100,7 +107,7 @@ Execute the commands below:
 	```
 - Clone repository
 	```powershell
-	git clone https://github.com/MrNeRF/LichtFeld-Studio
+	git clone --recurse-submodules https://github.com/MrNeRF/LichtFeld-Studio
 	```
 - Checkout stable version
 	```powershell
