@@ -22,7 +22,8 @@ LichtFeld Studio Keyboard Shortcuts (0.5.2)
 | | **`Ctrl + Shift + +`** | Increase Zoom Speed |
 | | **`Ctrl + Shift + -`** | Decrease Zoom Speed |
 | | **`F`** | Focus Camera on Selection |
-| | **`H`** | Go to Home |
+| | **`H`** | Go to Home View |
+| | **`Shift + H`** | Set Home View |
 | | **`Right Arrow →`** | Cycle Camera view - next image |
 | | **`Left Arrow ←`** | Cycle Camera view - previous image |
 | | | |
