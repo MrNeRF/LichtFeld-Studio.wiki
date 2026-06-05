@@ -15,7 +15,7 @@ LichtFeld Studio Keyboard Shortcuts (0.5.2)
 | | **`S`** | Move Backward |
 | | **`A`** | Move Left |
 | | **`D`** | Move Right |
-| | **`Q'** | Move Up |
+| | **`Q`** | Move Up |
 | | **`E`** | Move Down |
 | | **`Ctrl +`** | Increase Move Speed |
 | | **`Ctrl -`** | Decrease Move Speed |
