@@ -15,8 +15,8 @@ LichtFeld Studio Keyboard Shortcuts (0.5.2)
 | | **`S`** | Move Backward |
 | | **`A`** | Move Left |
 | | **`D`** | Move Right |
-| | **`E`** | Move Up (2)|
-| | **`Q`** | Move Down (2)|
+| | **`Q'** | Move Up |
+| | **`E`** | Move Down |
 | | **`Ctrl +`** | Increase Move Speed |
 | | **`Ctrl -`** | Decrease Move Speed |
 | | **`Ctrl + Shift + +`** | Increase Zoom Speed |
@@ -64,15 +64,6 @@ LichtFeld Studio Keyboard Shortcuts (0.5.2)
 | | **`X`** | Toggle Depth Box |
 | | **`Ctrl+Alt+C`** | Toggle Selection Crop Filter |
 | | **`Alt Scroll`** | Adjust Depth Box |
-| | | |
-| **BRUSH**|  |  |
-| | **`B`** | Cycle Brush Mode SAT/SEL|
-| | **'Shift + mouse wheel'** | Resize Brush +/-  |
-| | **'Ctrl + mouse wheel'** | Resize Brush +/- |
-| | **`Shift + LMB Drag`** | if SAT then increases saturation of the splats |
-| | **`Ctrl + LMB Drag`** | if SAT then increases saturation of the splats |
-| | **`Shift + LMB Drag`** | if SEL then selects ADD and you see it |
-| | **`Ctrl + LMB Drag`** | if SEL then selects ADD and you don't see it until key release(?)|
 | | | |
 | **SCENE** | |  |
 | | **Delete** | Delete Node in scene  |
