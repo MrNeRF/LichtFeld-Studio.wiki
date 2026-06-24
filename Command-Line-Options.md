@@ -1,4 +1,4 @@
-This is the return from --help got at 25/3/2026
+This is the return from --help got at 24/06/2026
 ```
 LichtFeld Studio: High-performance CUDA implementation of 3D Gaussian Splatting algorithm.
 
