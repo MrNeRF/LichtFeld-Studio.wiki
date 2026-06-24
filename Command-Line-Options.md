@@ -1,5 +1,5 @@
 This is the return from --help got at 25/3/2026
-
+```
 LichtFeld Studio: High-performance CUDA implementation of 3D Gaussian Splatting algorithm.
 
 OPTIONS:
@@ -109,3 +109,4 @@ lichtfeld-studio convert in.ply out.spz
 lichtfeld-studio plugin create my_plugin
 ENVIRONMENT:
 LOG_LEVEL -- Set log level (trace/debug/info/perf/warn/error)
+```
