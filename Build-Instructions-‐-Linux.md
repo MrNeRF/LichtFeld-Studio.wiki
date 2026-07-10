@@ -109,3 +109,87 @@ cmake -B build -DCMAKE_BUILD_TYPE=Release -G Ninja
 
 cmake --build build -- -j$(nproc)
 ```
+
+
+## Alternative: Native build without vcpkg
+
+The vcpkg-based build downloads and compiles ~40 dependencies from source, which takes 30–90 minutes on the first configure. If you prefer to install as much as possible via `apt` and only source-build what the distro doesn't ship, the setup below is a working alternative.
+
+Validated on **Ubuntu 24.04 LTS** with CUDA 12.8 and gcc-14.
+
+### 1. Install what apt provides
+
+```bash
+sudo apt update
+sudo apt install -y \
+  build-essential ninja-build cmake pkg-config git curl wget ca-certificates \
+  gcc-14 g++-14 patchelf \
+  libassimp-dev libboost-dev libboost-regex-dev \
+  libfmt-dev libfreetype-dev libglm-dev libgtest-dev \
+  libarchive-dev libwebp-dev nlohmann-json3-dev \
+  libopenimageio-dev libspdlog-dev libtbb-dev \
+  libzmq3-dev cppzmq-dev \
+  libvulkan-dev libvulkan-memory-allocator-dev \
+  libavcodec-dev libavformat-dev libx264-dev libswscale-dev libffmpeg-nvenc-dev \
+  glslang-dev glslang-tools \
+  python3 python3-dev python3-pip python3-full \
+  libgtk-3-dev libxinerama-dev libxcursor-dev libxi-dev libxrandr-dev \
+  libxkbcommon-dev libxxf86vm-dev libwayland-dev libegl1-mesa-dev \
+  libgles2-mesa-dev libasound2-dev libpulse-dev libdbus-1-dev
+
+python3 -m pip install --user --break-system-packages "nanobind>=2.12,<3"
+```
+
+### 2. Source-build what isn't in apt
+
+The following aren't available (or are too old) in the noble archive and need a source build into a local prefix such as `~/.local/lfs-deps`:
+
+- **args** 6.4.8
+- **Dear ImGui** — must be the `docking` branch (uses `ImGuiConfigFlags_DockingEnable`)
+- **ImPlot** 0.17
+- **SDL3** ≥ 3.4.2 (noble only ships SDL2)
+- **volk** ≥ 1.4.341
+- **OpenUSD** ≥ v26.03
+- **lunasvg 3.x** (RmlUi 6.2 needs the 3.x `boundingBox` API)
+- **RmlUi 6.2** built STATIC (the project's Linux wrapper uses `--whole-archive`)
+- **shader-slang** 2026.13 prebuilt tarball
+- **nlohmann_json** v3.12+ (noble ships 3.11; `src/tcp` uses `std::optional` `to_json` from 3.12)
+
+After building, stamp `$ORIGIN` as RUNPATH on every `.so` under the prefix — RUNPATH is not inherited across load layers, so without this step lunasvg won't be able to find its own libplutovg at runtime:
+
+```bash
+export PATH=$HOME/.local/bin:$PATH
+for so in ~/.local/lfs-deps/lib/*.so*; do
+  [ -L "$so" ] || [ ! -f "$so" ] && continue
+  file "$so" | grep -q ELF || continue
+  patchelf --set-rpath '$ORIGIN' "$so"
+done
+```
+
+### 3. Configure and build
+
+```bash
+cmake -B build-ubuntu -S . -G Ninja \
+  -DCMAKE_BUILD_TYPE=Release \
+  -DLFS_USE_VCPKG=OFF \
+  -DCMAKE_CUDA_COMPILER=/usr/local/cuda/bin/nvcc \
+  -DCMAKE_PREFIX_PATH="$HOME/.local/lfs-deps;$(python3 -c 'import nanobind;print(nanobind.cmake_dir())')" \
+  -DLFS_EXTRA_RUNTIME_DIRS="$HOME/.local/lfs-deps/lib" \
+  -DPython_EXECUTABLE=/usr/bin/python3.12 \
+  -DCUDA_DEVICE_DEBUG=OFF
+
+cmake --build build-ubuntu -j$(nproc)
+./build-ubuntu/LichtFeld-Studio --version
+```
+
+`LFS_USE_VCPKG=OFF` skips the vcpkg toolchain entirely; `LFS_EXTRA_RUNTIME_DIRS` bakes the deps prefix into the binary's RUNPATH so it runs without `LD_LIBRARY_PATH`. Pinning `Python_EXECUTABLE` to the system Python 3.12 avoids miniconda/anaconda leaking a mismatched `fmt` / `spdlog` via its include path.
+
+### Ready-to-run scripts
+
+A fork at [huluoboge/LichtFeld-Studio](https://github.com/huluoboge/LichtFeld-Studio) maintains a bootstrap script that does all of the above end-to-end:
+
+- [`scripts/bootstrap-ubuntu-deps.sh`](https://github.com/huluoboge/LichtFeld-Studio/blob/master/scripts/bootstrap-ubuntu-deps.sh) — installs apt/pip deps and source-builds the rest into `~/.local/lfs-deps` (idempotent)
+- [`compile-ubuntu.sh`](https://github.com/huluoboge/LichtFeld-Studio/blob/master/compile-ubuntu.sh) — one-shot configure + build
+- [`docs/BUILD_UBUNTU_NATIVE.md`](https://github.com/huluoboge/LichtFeld-Studio/blob/master/docs/BUILD_UBUNTU_NATIVE.md) — full walkthrough, layout, troubleshooting
+
+The fork also carries three minor CMakeLists patches that the native path needs (`find_package(ZLIB)` in `src/io`, a guard on the vcpkg-specific `glslang_DIR` override in `src/visualizer`, and an `LFS_EXTRA_RUNTIME_DIRS` cache variable for RUNPATH). See its `master` branch for the diff.
