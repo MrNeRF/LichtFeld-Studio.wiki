@@ -27,7 +27,7 @@ To enable 3DGUT, use the `--gut` flag.
 
 # BG Modulation
 Short for "Background Modulation"
-By default a black background is used for training the splat. Due to the nature of gasussian splatting, if pictures contain dark/black areas that serve as background, those areas will be made transparent or even no gaussians (no need for gaussians as the area is already black).  BG modulation alters the background color dynamically during training using a sine pattern so that these areas will be covered with non-transparent (and dark/black) gaussians.
+By default a black background is used for training the splat. Due to the nature of gaussian splatting, if pictures contain dark/black areas that serve as background, those areas will be made transparent or even no gaussians (no need for gaussians as the area is already black).  BG modulation alters the background color dynamically during training using a sine pattern so that these areas will be covered with non-transparent (and dark/black) gaussians.
 Most notable, if you woul change the background in the viewer to RED, you would see a lot of red areas in the transparent areas.  Or when you import the model into some larger scene, these transparent areas would also become noticeable as other elements of the scene would become visible as well
 
 Without Background Modulation:
