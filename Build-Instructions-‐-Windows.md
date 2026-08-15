@@ -1,4 +1,4 @@
-#### Note: If you only want to run Lichtfeld Studio, you don't need to do any of this. Donate to support the project then you can just grab a pre-built zip from [here](https://portal.lichtfeld.io) instead, extract it, and just run the .exe in the bin folder.
+#### Note: If you only want to run LichtFeld Studio, you don't need to do any of this. Pre-built Windows zips are available through the [LichtFeld Portal](https://portal.lichtfeld.io): register, make a donation of your choosing (this funds development), download the zip, extract it, and run the .exe in the bin folder.
 
 # TLDR
 

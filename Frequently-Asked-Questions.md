@@ -1,5 +1,5 @@
 ## Where can I find a binary download or installer ?
-LFS is not yet meant for a wide public release. There is no installer yet, because the software is not yet in a state that is stable enough for the support that a wide audience would require. Once development has progressed enough and we have a stabilization pass, there will be an installer.
+Pre-built Windows binaries are available through the [LichtFeld Portal](https://portal.lichtfeld.io/). Access is paid: you register and make a donation of your choosing, which funds development, and you get the current release plus daily builds as a zip (unzip and run the .exe in the bin folder; there is no installer). Binaries are not published on GitHub Releases. Linux users and anyone who prefers not to pay can build from source for free under GPLv3, see the build instructions on the [Home](https://github.com/MrNeRF/LichtFeld-Studio/wiki) page.
 
 ## When I use LFS to train a scene, my scene "explodes". What could be the cause?
 - Possible Causes:
